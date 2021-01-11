@@ -1,4 +1,4 @@
-News
+![](https://www.arenztopia.com/images/undraw_selection_92i4.svg)News
 
 # HIRING EMPLOYEES NOW!
 To become an employee of the Dragontopia City News Department, [fill out this google forms](https://forms.gle/cCPY1hg9XTqusdxY9)
