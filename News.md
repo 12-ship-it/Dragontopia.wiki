@@ -2,3 +2,5 @@ News
 
 # HIRING EMPLOYEES NOW!
 To become an employee of the Dragontopia City News Department, [fill out this google forms](https://forms.gle/cCPY1hg9XTqusdxY9)
+
+Editor in Chief: Ryan Zou
